@@ -4668,6 +4668,8 @@
       "Tonne",
       "t",
       "tonne",
+      "tonnes",
+      "Tonnes",
       "T"
     ],
     "symbol": "t",
@@ -5282,7 +5284,10 @@
       "t / hr",
       "TONNE PER HR",
       "t/h",
-      "t/hr"
+      "t/hr",
+      "Tonnes/h",
+      "tonnes/h",
+      "tonn/h"
     ],
     "symbol": "t/h",
     "conversion": {

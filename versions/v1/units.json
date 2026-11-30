@@ -2350,6 +2350,8 @@
       "A",
       "Amps",
       "amps",
+      "Amp",
+      "amp",
       "AAC",
       "ADC",
       "A: ampere"
@@ -2633,7 +2635,9 @@
       "volts AC",
       "VAC",
       "Vac",
-      "VDC"
+      "VDC",
+      "V ac",
+      "V dc"
     ],
     "symbol": "V",
     "conversion": {
@@ -6313,7 +6317,8 @@
       "kV ⋅ A",
       "Kilovolt Ampere",
       "Kilovolt ampere",
-      "kV A"
+      "kV A",
+      "kVA"
     ],
     "symbol": "kV⋅A",
     "conversion": {
@@ -6504,7 +6509,8 @@
       "volt A",
       "V ampere",
       "volt ampere",
-      "V A"
+      "V A",
+      "VA"
     ],
     "symbol": "V⋅A",
     "conversion": {
@@ -7703,6 +7709,7 @@
     "longName": "Ohm",
     "aliasNames": [
       "ohm",
+      "ohms",
       "Ω",
       "OHM"
     ],
@@ -13067,6 +13074,7 @@
     "longName": "Ohm Meter",
     "aliasNames": [
       "OhmM",
+      "Ohm m",
       "Ω·m",
       "OHM.M"
     ],

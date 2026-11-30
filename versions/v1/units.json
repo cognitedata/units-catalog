@@ -4507,6 +4507,62 @@
     "sourceReference": "https://qudt.org/vocab/unit/LB-PER-FT"
   },
   {
+    "externalId": "lower_explosive_limit_fraction:fraction",
+    "name": "FRACTION",
+    "quantity": "Lower Explosive Limit Fraction",
+    "longName": "Fraction of Lower Explosive Limit",
+    "aliasNames": [
+      "LFL"
+    ],
+    "symbol": "LEL",
+    "conversion": {
+      "multiplier": 1.0,
+      "offset": 0.0
+    },
+    "source": "Custom based on IEC 60079-29-4:2009 / EN 60079-29-4:2010 (lower flammable limit, LFL, 3.4.6, synonymous with lower explosive limit, LEL, 3.4.3; 100 %LFL × 1 metre = 1 LFL.metre, 3.4.5) - https://webstore.iec.ch/en/publication/647",
+    "sourceReference": null
+  },
+  {
+    "externalId": "lower_explosive_limit_fraction:percent",
+    "name": "PERCENT",
+    "quantity": "Lower Explosive Limit Fraction",
+    "longName": "Percent of Lower Explosive Limit",
+    "aliasNames": [
+      "% LEL",
+      "%lel",
+      "%LFL",
+      "percent of lower explosive limit"
+    ],
+    "symbol": "%LEL",
+    "conversion": {
+      "multiplier": 0.01,
+      "offset": 0.0
+    },
+    "source": "Custom based on IEC 60079-29-4:2009 / EN 60079-29-4:2010 (percent of the lower flammable limit, %LFL, 3.4.5 and 3.4.6, synonymous with lower explosive limit, LEL, 3.4.3) - https://webstore.iec.ch/en/publication/647",
+    "sourceReference": null
+  },
+  {
+    "externalId": "lower_explosive_limit_path_integral:lel-m",
+    "name": "LEL-M",
+    "quantity": "Lower Explosive Limit Path Integral",
+    "longName": "Lower Explosive Limit Meter",
+    "aliasNames": [
+      "LELm",
+      "LEL.m",
+      "LFL⋅m",
+      "LFL.m",
+      "LEL meter",
+      "LEL metre"
+    ],
+    "symbol": "LEL⋅m",
+    "conversion": {
+      "multiplier": 1.0,
+      "offset": 0.0
+    },
+    "source": "Custom based on IEC 60079-29-4:2009 / EN 60079-29-4:2010 (integral concentration along the optical path in LFL.metre, 3.4.5) - https://webstore.iec.ch/en/publication/647",
+    "sourceReference": null
+  },
+  {
     "externalId": "mass:centigm",
     "name": "CentiGM",
     "quantity": "Mass",

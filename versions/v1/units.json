@@ -5098,7 +5098,8 @@
       "lbm / Hour",
       "LB per HR",
       "pound mass per hr",
-      "LB / hr"
+      "LB / hr",
+      "lb/h"
     ],
     "symbol": "lbm/h",
     "conversion": {
@@ -11395,7 +11396,9 @@
       "m3/d",
       "m³/d:",
       "M3/D",
-      "m3/D"
+      "m3/D",
+      "m³/d",
+      "m3/day"
     ],
     "symbol": "m³/day",
     "conversion": {

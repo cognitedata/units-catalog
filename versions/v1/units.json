@@ -1837,7 +1837,10 @@
       "%",
       "PERCENT",
       "Percent",
-      "% or pct: percent"
+      "% or pct: percent",
+      "pct",
+      "Pct",
+      "PCT"
     ],
     "symbol": "%",
     "conversion": {

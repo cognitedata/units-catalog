@@ -4758,11 +4758,13 @@
     "quantity": "Mass Per Standard Volume",
     "longName": "Pound per Million Standard Cubic Foot (@60°F, 14.7 psi)",
     "aliasNames": [
+      "lb/MMscf",
+      "lb/MMSCF",
       "Pound per Million Standard Cubic Foot",
       "pound per million standard cubic foot",
       "Pounds per Million Standard Cubic Feet"
     ],
-    "symbol": "lb/MMscf",
+    "symbol": "lbm/MMscf",
     "conversion": {
       "multiplier": 1.6018463373960138E-5,
       "offset": 0.0

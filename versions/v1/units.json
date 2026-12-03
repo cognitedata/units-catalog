@@ -4519,7 +4519,7 @@
       "multiplier": 1.0,
       "offset": 0.0
     },
-    "source": "Custom based on IEC 60079-29-4:2009 / EN 60079-29-4:2010 (lower flammable limit, LFL, 3.4.6, synonymous with lower explosive limit, LEL, 3.4.3; 100 %LFL × 1 metre = 1 LFL.metre, 3.4.5) - https://webstore.iec.ch/en/publication/647",
+    "source": "Custom based on IEC 60079-29-4:2009 / EN 60079-29-4:2010 (lower flammable limit, LFL, 3.4.6, with explosive and flammable treated as synonymous per 3.4.3 Note 4; 100 %LFL × 1 metre = 1 LFL.metre, 3.4.5 Note 2) - https://webstore.iec.ch/en/publication/647",
     "sourceReference": null
   },
   {
@@ -4538,7 +4538,7 @@
       "multiplier": 0.01,
       "offset": 0.0
     },
-    "source": "Custom based on IEC 60079-29-4:2009 / EN 60079-29-4:2010 (percent of the lower flammable limit, %LFL, 3.4.5 and 3.4.6, synonymous with lower explosive limit, LEL, 3.4.3) - https://webstore.iec.ch/en/publication/647",
+    "source": "Custom based on IEC 60079-29-4:2009 / EN 60079-29-4:2010 (percent of the lower flammable limit, %LFL, 3.4.5 and 3.4.6, with explosive and flammable treated as synonymous per 3.4.3 Note 4) - https://webstore.iec.ch/en/publication/647",
     "sourceReference": null
   },
   {
@@ -4549,12 +4549,12 @@
     "aliasNames": [
       "LELm",
       "LEL.m",
-      "LFL⋅m",
+      "LFL·m",
       "LFL.m",
       "LEL meter",
       "LEL metre"
     ],
-    "symbol": "LEL⋅m",
+    "symbol": "LEL·m",
     "conversion": {
       "multiplier": 1.0,
       "offset": 0.0

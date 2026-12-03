@@ -4414,7 +4414,11 @@
       "Micrometre",
       "µm",
       "micrometer",
-      "MicroM"
+      "MicroM",
+      "um",
+      "micron",
+      "Micron",
+      "MICRN"
     ],
     "symbol": "µm",
     "conversion": {

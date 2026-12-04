@@ -1837,7 +1837,10 @@
       "%",
       "PERCENT",
       "Percent",
-      "% or pct: percent"
+      "% or pct: percent",
+      "pct",
+      "Pct",
+      "PCT"
     ],
     "symbol": "%",
     "conversion": {
@@ -2350,6 +2353,8 @@
       "A",
       "Amps",
       "amps",
+      "Amp",
+      "amp",
       "AAC",
       "ADC",
       "A: ampere"
@@ -2633,7 +2638,9 @@
       "volts AC",
       "VAC",
       "Vac",
-      "VDC"
+      "VDC",
+      "V ac",
+      "V dc"
     ],
     "symbol": "V",
     "conversion": {
@@ -2983,6 +2990,27 @@
     },
     "source": "qudt.org",
     "sourceReference": "https://qudt.org/vocab/unit/KiloW-HR"
+  },
+  {
+    "externalId": "energy:megabtu_it",
+    "name": "MegaBTU_IT",
+    "quantity": "Energy",
+    "longName": "Mega British Thermal Unit (International Definition)",
+    "aliasNames": [
+      "mega british thermal unit (international definition)",
+      "MegaBTU_IT",
+      "Mega British Thermal Unit (International Definition)",
+      "MMBTU",
+      "MMBtu",
+      "MMBTU_IT"
+    ],
+    "symbol": "MBtu{IT}",
+    "conversion": {
+      "multiplier": 1055055852.62,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/MegaBTU_IT"
   },
   {
     "externalId": "energy:megaj",
@@ -4389,7 +4417,11 @@
       "Micrometre",
       "µm",
       "micrometer",
-      "MicroM"
+      "MicroM",
+      "um",
+      "micron",
+      "Micron",
+      "MICRN"
     ],
     "symbol": "µm",
     "conversion": {
@@ -6333,7 +6365,8 @@
       "kV ⋅ A",
       "Kilovolt Ampere",
       "Kilovolt ampere",
-      "kV A"
+      "kV A",
+      "kVA"
     ],
     "symbol": "kV⋅A",
     "conversion": {
@@ -6524,7 +6557,8 @@
       "volt A",
       "V ampere",
       "volt ampere",
-      "V A"
+      "V A",
+      "VA"
     ],
     "symbol": "V⋅A",
     "conversion": {
@@ -7723,6 +7757,7 @@
     "longName": "Ohm",
     "aliasNames": [
       "ohm",
+      "ohms",
       "Ω",
       "OHM"
     ],
@@ -8231,6 +8266,26 @@
     },
     "source": "Custom based on Energistics Unit of Measure Standard v1.0.1 (standard-condition unit, converted as plain volume per Usage Guide §3.3.3) - https://www.energistics.org/energistics-unit-of-measure-standard",
     "sourceReference": null
+  },
+  {
+    "externalId": "surface_tension:dyn-per-centim",
+    "name": "DYN-PER-CentiM",
+    "quantity": "Surface Tension",
+    "longName": "Dyne per Centimeter",
+    "aliasNames": [
+      "dyne/cm",
+      "dyne per centimeter",
+      "dyne per centimetre",
+      "Dyne per Centimeter",
+      "DYN-PER-CentiM"
+    ],
+    "symbol": "dyn/cm",
+    "conversion": {
+      "multiplier": 0.001,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/DYN-PER-CentiM"
   },
   {
     "externalId": "surface_tension:ft-lb_f-per-ft2",
@@ -9968,6 +10023,30 @@
     },
     "source": "qudt.org",
     "sourceReference": "https://qudt.org/vocab/unit/MilliM-PER-YR"
+  },
+  {
+    "externalId": "velocity:milliin-per-yr",
+    "name": "MilliIN-PER-YR",
+    "quantity": "Velocity",
+    "longName": "Milli-inch per Year",
+    "aliasNames": [
+      "mil/a",
+      "mils/yr",
+      "Milli-inch per Year",
+      "milli-inch per year",
+      "mil per year",
+      "mils per year",
+      "mpy",
+      "0.001 inches/year",
+      "0.001 inches/yr"
+    ],
+    "symbol": "mil/yr",
+    "conversion": {
+      "multiplier": 8.048774304763353E-13,
+      "offset": 0.0
+    },
+    "source": "Energistics",
+    "sourceReference": "https://www.energistics.org/energistics-unit-of-measure-standard"
   },
   {
     "externalId": "velocity:millim-per-wk",
@@ -13106,6 +13185,7 @@
     "longName": "Ohm Meter",
     "aliasNames": [
       "OhmM",
+      "Ohm m",
       "Ω·m",
       "OHM.M"
     ],

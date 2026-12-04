@@ -1837,7 +1837,10 @@
       "%",
       "PERCENT",
       "Percent",
-      "% or pct: percent"
+      "% or pct: percent",
+      "pct",
+      "Pct",
+      "PCT"
     ],
     "symbol": "%",
     "conversion": {
@@ -2350,6 +2353,8 @@
       "A",
       "Amps",
       "amps",
+      "Amp",
+      "amp",
       "AAC",
       "ADC",
       "A: ampere"
@@ -2633,7 +2638,9 @@
       "volts AC",
       "VAC",
       "Vac",
-      "VDC"
+      "VDC",
+      "V ac",
+      "V dc"
     ],
     "symbol": "V",
     "conversion": {
@@ -2983,6 +2990,27 @@
     },
     "source": "qudt.org",
     "sourceReference": "https://qudt.org/vocab/unit/KiloW-HR"
+  },
+  {
+    "externalId": "energy:megabtu_it",
+    "name": "MegaBTU_IT",
+    "quantity": "Energy",
+    "longName": "Mega British Thermal Unit (International Definition)",
+    "aliasNames": [
+      "mega british thermal unit (international definition)",
+      "MegaBTU_IT",
+      "Mega British Thermal Unit (International Definition)",
+      "MMBTU",
+      "MMBtu",
+      "MMBTU_IT"
+    ],
+    "symbol": "MBtu{IT}",
+    "conversion": {
+      "multiplier": 1055055852.62,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/MegaBTU_IT"
   },
   {
     "externalId": "energy:megaj",
@@ -4389,7 +4417,11 @@
       "Micrometre",
       "µm",
       "micrometer",
-      "MicroM"
+      "MicroM",
+      "um",
+      "micron",
+      "Micron",
+      "MICRN"
     ],
     "symbol": "µm",
     "conversion": {
@@ -4668,6 +4700,8 @@
       "Tonne",
       "t",
       "tonne",
+      "tonnes",
+      "Tonnes",
       "T"
     ],
     "symbol": "t",
@@ -4747,6 +4781,26 @@
     "symbol": "kg/Sm³",
     "conversion": {
       "multiplier": 1.0,
+      "offset": 0.0
+    },
+    "source": "Custom based on Energistics Unit of Measure Standard v1.0.1 (standard-condition unit, converted as plain volume per Usage Guide §3.3.3) - https://www.energistics.org/energistics-unit-of-measure-standard",
+    "sourceReference": null
+  },
+  {
+    "externalId": "mass_per_standard_volume:lb-per-mega_scf_1atm_60deg_f",
+    "name": "LB-PER-MEGA_SCF_1ATM_60DEG_F",
+    "quantity": "Mass Per Standard Volume",
+    "longName": "Pound per Million Standard Cubic Foot (@60°F, 14.7 psi)",
+    "aliasNames": [
+      "lb/MMscf",
+      "lb/MMSCF",
+      "Pound per Million Standard Cubic Foot",
+      "pound per million standard cubic foot",
+      "Pounds per Million Standard Cubic Feet"
+    ],
+    "symbol": "lbm/MMscf",
+    "conversion": {
+      "multiplier": 1.6018463373960138E-5,
       "offset": 0.0
     },
     "source": "Custom based on Energistics Unit of Measure Standard v1.0.1 (standard-condition unit, converted as plain volume per Usage Guide §3.3.3) - https://www.energistics.org/energistics-unit-of-measure-standard",
@@ -5283,7 +5337,10 @@
       "t / hr",
       "TONNE PER HR",
       "t/h",
-      "t/hr"
+      "t/hr",
+      "Tonnes/h",
+      "tonnes/h",
+      "tonn/h"
     ],
     "symbol": "t/h",
     "conversion": {
@@ -6314,7 +6371,8 @@
       "kV ⋅ A",
       "Kilovolt Ampere",
       "Kilovolt ampere",
-      "kV A"
+      "kV A",
+      "kVA"
     ],
     "symbol": "kV⋅A",
     "conversion": {
@@ -6505,7 +6563,8 @@
       "volt A",
       "V ampere",
       "volt ampere",
-      "V A"
+      "V A",
+      "VA"
     ],
     "symbol": "V⋅A",
     "conversion": {
@@ -7704,6 +7763,7 @@
     "longName": "Ohm",
     "aliasNames": [
       "ohm",
+      "ohms",
       "Ω",
       "OHM"
     ],
@@ -8212,6 +8272,26 @@
     },
     "source": "Custom based on Energistics Unit of Measure Standard v1.0.1 (standard-condition unit, converted as plain volume per Usage Guide §3.3.3) - https://www.energistics.org/energistics-unit-of-measure-standard",
     "sourceReference": null
+  },
+  {
+    "externalId": "surface_tension:dyn-per-centim",
+    "name": "DYN-PER-CentiM",
+    "quantity": "Surface Tension",
+    "longName": "Dyne per Centimeter",
+    "aliasNames": [
+      "dyne/cm",
+      "dyne per centimeter",
+      "dyne per centimetre",
+      "Dyne per Centimeter",
+      "DYN-PER-CentiM"
+    ],
+    "symbol": "dyn/cm",
+    "conversion": {
+      "multiplier": 0.001,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/DYN-PER-CentiM"
   },
   {
     "externalId": "surface_tension:ft-lb_f-per-ft2",
@@ -9951,6 +10031,30 @@
     "sourceReference": "https://qudt.org/vocab/unit/MilliM-PER-YR"
   },
   {
+    "externalId": "velocity:milliin-per-yr",
+    "name": "MilliIN-PER-YR",
+    "quantity": "Velocity",
+    "longName": "Milli-inch per Year",
+    "aliasNames": [
+      "mil/a",
+      "mils/yr",
+      "Milli-inch per Year",
+      "milli-inch per year",
+      "mil per year",
+      "mils per year",
+      "mpy",
+      "0.001 inches/year",
+      "0.001 inches/yr"
+    ],
+    "symbol": "mil/yr",
+    "conversion": {
+      "multiplier": 8.048774304763353E-13,
+      "offset": 0.0
+    },
+    "source": "Energistics",
+    "sourceReference": "https://www.energistics.org/energistics-unit-of-measure-standard"
+  },
+  {
     "externalId": "velocity:millim-per-wk",
     "name": "MilliM-PER-WK",
     "quantity": "Velocity",
@@ -10533,6 +10637,25 @@
     "symbol": "Rm³/d",
     "conversion": {
       "multiplier": 1.1574074074074073e-05,
+      "offset": 0.0
+    },
+    "source": "Custom based on Energistics Unit of Measure Standard v1.0.1 (reservoir-condition unit, converted as plain volume per Usage Guide §3.3.4) - https://www.energistics.org/energistics-unit-of-measure-standard",
+    "sourceReference": null
+  },
+  {
+    "externalId": "reservoir_volume_flow_rate:mega_rcf-per-day",
+    "name": "MEGA_RCF-PER-DAY",
+    "quantity": "Reservoir Volume Flow Rate",
+    "longName": "Million Reservoir Cubic Foot per Day",
+    "aliasNames": [
+      "RMMcf/day",
+      "Million Reservoir Cubic Foot per Day",
+      "million reservoir cubic foot per day",
+      "Million Reservoir Cubic Feet per Day"
+    ],
+    "symbol": "RMMcf/d",
+    "conversion": {
+      "multiplier": 0.32774128,
       "offset": 0.0
     },
     "source": "Custom based on Energistics Unit of Measure Standard v1.0.1 (reservoir-condition unit, converted as plain volume per Usage Guide §3.3.4) - https://www.energistics.org/energistics-unit-of-measure-standard",
@@ -13070,6 +13193,7 @@
     "longName": "Ohm Meter",
     "aliasNames": [
       "OhmM",
+      "Ohm m",
       "Ω·m",
       "OHM.M"
     ],

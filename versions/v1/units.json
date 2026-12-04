@@ -4787,6 +4787,26 @@
     "sourceReference": null
   },
   {
+    "externalId": "mass_per_standard_volume:lb-per-mega_scf_1atm_60deg_f",
+    "name": "LB-PER-MEGA_SCF_1ATM_60DEG_F",
+    "quantity": "Mass Per Standard Volume",
+    "longName": "Pound per Million Standard Cubic Foot (@60°F, 14.7 psi)",
+    "aliasNames": [
+      "lb/MMscf",
+      "lb/MMSCF",
+      "Pound per Million Standard Cubic Foot",
+      "pound per million standard cubic foot",
+      "Pounds per Million Standard Cubic Feet"
+    ],
+    "symbol": "lbm/MMscf",
+    "conversion": {
+      "multiplier": 1.6018463373960138E-5,
+      "offset": 0.0
+    },
+    "source": "Custom based on Energistics Unit of Measure Standard v1.0.1 (standard-condition unit, converted as plain volume per Usage Guide §3.3.3) - https://www.energistics.org/energistics-unit-of-measure-standard",
+    "sourceReference": null
+  },
+  {
     "externalId": "mass_concentration:milligm-per-millil",
     "name": "MilliGM-PER-MilliL",
     "quantity": "Mass Concentration",
@@ -10616,6 +10636,25 @@
     "symbol": "Rm³/d",
     "conversion": {
       "multiplier": 1.1574074074074073e-05,
+      "offset": 0.0
+    },
+    "source": "Custom based on Energistics Unit of Measure Standard v1.0.1 (reservoir-condition unit, converted as plain volume per Usage Guide §3.3.4) - https://www.energistics.org/energistics-unit-of-measure-standard",
+    "sourceReference": null
+  },
+  {
+    "externalId": "reservoir_volume_flow_rate:mega_rcf-per-day",
+    "name": "MEGA_RCF-PER-DAY",
+    "quantity": "Reservoir Volume Flow Rate",
+    "longName": "Million Reservoir Cubic Foot per Day",
+    "aliasNames": [
+      "RMMcf/day",
+      "Million Reservoir Cubic Foot per Day",
+      "million reservoir cubic foot per day",
+      "Million Reservoir Cubic Feet per Day"
+    ],
+    "symbol": "RMMcf/d",
+    "conversion": {
+      "multiplier": 0.32774128,
       "offset": 0.0
     },
     "source": "Custom based on Energistics Unit of Measure Standard v1.0.1 (reservoir-condition unit, converted as plain volume per Usage Guide §3.3.4) - https://www.energistics.org/energistics-unit-of-measure-standard",

@@ -4377,7 +4377,8 @@
       "M",
       "metre",
       "meter",
-      "Meter"
+      "Meter",
+      "meters"
     ],
     "symbol": "m",
     "conversion": {
@@ -7783,7 +7784,8 @@
       "KiloOHM",
       "Kiloohm",
       "kOhm",
-      "kohm"
+      "kohm",
+      "kOhms"
     ],
     "symbol": "kΩ",
     "conversion": {
@@ -7820,6 +7822,7 @@
     "aliasNames": [
       "ohm",
       "ohms",
+      "Ohms",
       "Ω",
       "OHM"
     ],
@@ -9307,7 +9310,8 @@
       "millisecond",
       "milliseconds",
       "ms",
-      "MilliSEC"
+      "MilliSEC",
+      "msec"
     ],
     "symbol": "ms",
     "conversion": {
@@ -9326,7 +9330,9 @@
       "minute",
       "min",
       "Minute",
-      "MIN"
+      "MIN",
+      "minutes",
+      "mins"
     ],
     "symbol": "min",
     "conversion": {
@@ -10242,7 +10248,8 @@
       "cubic centimetre",
       "cm³",
       "CentiM3",
-      "cubic centimeter"
+      "cubic centimeter",
+      "cc"
     ],
     "symbol": "cm³",
     "conversion": {
@@ -10408,7 +10415,8 @@
       "l",
       "l: litre",
       "Litres",
-      "litres"
+      "litres",
+      "liters"
     ],
     "symbol": "L",
     "conversion": {
@@ -11388,7 +11396,8 @@
       "L/HR",
       "L/Hr",
       "L/H",
-      "L/h"
+      "L/h",
+      "liters/h"
     ],
     "symbol": "L/hr",
     "conversion": {

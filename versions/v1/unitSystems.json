@@ -111,6 +111,14 @@
         "unitExternalId": "linear_density:kilogm-per-m"
       },
       {
+        "name": "Lower Explosive Limit Fraction",
+        "unitExternalId": "lower_explosive_limit_fraction:fraction"
+      },
+      {
+        "name": "Lower Explosive Limit Path Integral",
+        "unitExternalId": "lower_explosive_limit_path_integral:lel-m"
+      },
+      {
         "name": "Mass",
         "unitExternalId": "mass:kilogm"
       },
@@ -394,6 +402,14 @@
       {
         "name": "Length",
         "unitExternalId": "length:m"
+      },
+      {
+        "name": "Lower Explosive Limit Fraction",
+        "unitExternalId": "lower_explosive_limit_fraction:fraction"
+      },
+      {
+        "name": "Lower Explosive Limit Path Integral",
+        "unitExternalId": "lower_explosive_limit_path_integral:lel-m"
       },
       {
         "name": "Mass",

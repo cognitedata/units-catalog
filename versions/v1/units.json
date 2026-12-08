@@ -737,7 +737,9 @@
       "deg",
       "Deg",
       "Degree",
-      "DEGA"
+      "DEGA",
+      "degrees",
+      "Degrees"
     ],
     "symbol": "°",
     "conversion": {

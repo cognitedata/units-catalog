@@ -245,6 +245,8 @@ class UnitTest {
             "kW\u22c5h" to "kW h", // dot operator/space
             "KLB*FT" to "KLB FT", // asterisk/space
             "klbf\u22c5ft" to "klbf*ft", // dot operator/asterisk
+            "Pa\u22c5s" to "Pa\u2022s", // dot operator/bullet
+            "kW\u22c5h" to "kW\u2219h", // dot operator/bullet operator
         )
 
         for (variant in variants) {
@@ -277,6 +279,7 @@ class UnitTest {
         val unitService = UnitService.service
         assertEquals("J/m²", unitService.normalizeName("J  \n \t \u00a0  /  m²"))
         assertEquals("a b c d e f", unitService.normalizeName("a  b*  c \u00a0 d \u00b7 e \u22c5 f"))
+        assertEquals("a b c", unitService.normalizeName("a\u2022b \u2219 c"))
         assertEquals("\u03bc \u03a9 \u00b0", unitService.normalizeName("\u00b5 \u2126 \u00ba"))
     }
 

@@ -163,7 +163,9 @@
       "metre / s²",
       "Metre per Square Second",
       "meter per SEC2",
-      "M PER S2"
+      "M PER S2",
+      "m/s2",
+      "m/s^2"
     ],
     "symbol": "m/s²",
     "conversion": {

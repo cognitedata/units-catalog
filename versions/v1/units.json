@@ -13469,6 +13469,28 @@
     "sourceReference": "https://qudt.org/vocab/unit/MilliGM-PER-L"
   },
   {
+    "externalId": "mass_concentration:microgm-per-l",
+    "name": "MicroGM-PER-L",
+    "quantity": "Mass Concentration",
+    "longName": "Microgram per Liter",
+    "aliasNames": [
+      "micrograms per liter",
+      "μg/Liter",
+      "μg per L",
+      "μg/Litre",
+      "μg/l",
+      "ug/L",
+      "ug/l"
+    ],
+    "symbol": "μg/L",
+    "conversion": {
+      "multiplier": 1e-06,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/MicroGM-PER-L"
+  },
+  {
     "externalId": "volume_fraction:bbl_us-per-bbl_us",
     "name": "BBL_US-PER-BBL_US",
     "quantity": "Volume Fraction",

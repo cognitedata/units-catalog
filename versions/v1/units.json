@@ -163,7 +163,9 @@
       "metre / s²",
       "Metre per Square Second",
       "meter per SEC2",
-      "M PER S2"
+      "M PER S2",
+      "m/s2",
+      "m/s^2"
     ],
     "symbol": "m/s²",
     "conversion": {
@@ -737,7 +739,9 @@
       "deg",
       "Deg",
       "Degree",
-      "DEGA"
+      "DEGA",
+      "degrees",
+      "Degrees"
     ],
     "symbol": "°",
     "conversion": {
@@ -1311,7 +1315,10 @@
       "Gram / CM3",
       "Gram / cm³",
       "g/cm^3",
-      "g/cm3"
+      "g/cm3",
+      "g/ml",
+      "g/mL",
+      "g/cc"
     ],
     "symbol": "g/cm³",
     "conversion": {
@@ -4377,7 +4384,8 @@
       "M",
       "metre",
       "meter",
-      "Meter"
+      "Meter",
+      "meters"
     ],
     "symbol": "m",
     "conversion": {
@@ -6488,6 +6496,25 @@
     "sourceReference": "https://qudt.org/vocab/unit/MegaBTU_IT-PER-HR"
   },
   {
+    "externalId": "power:megaj-per-hr",
+    "name": "MegaJ-PER-HR",
+    "quantity": "Power",
+    "longName": "Megajoule per Hour",
+    "aliasNames": [
+      "MJ/hr",
+      "megajoule per hour",
+      "Megajoule per Hour",
+      "MegaJ-PER-HR"
+    ],
+    "symbol": "MJ/h",
+    "conversion": {
+      "multiplier": 277.77777777777778,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/MegaJ-PER-HR"
+  },
+  {
     "externalId": "power:megaj-per-sec",
     "name": "MegaJ-PER-SEC",
     "quantity": "Power",
@@ -7783,7 +7810,8 @@
       "KiloOHM",
       "Kiloohm",
       "kOhm",
-      "kohm"
+      "kohm",
+      "kOhms"
     ],
     "symbol": "kΩ",
     "conversion": {
@@ -7820,6 +7848,7 @@
     "aliasNames": [
       "ohm",
       "ohms",
+      "Ohms",
       "Ω",
       "OHM"
     ],
@@ -8697,6 +8726,25 @@
     "sourceReference": "https://qudt.org/vocab/unit/MegaJ-PER-M2"
   },
   {
+    "externalId": "surface_tension:millin-per-m",
+    "name": "MilliN-PER-M",
+    "quantity": "Surface Tension",
+    "longName": "Millinewton per Meter",
+    "aliasNames": [
+      "millinewton per meter",
+      "millinewton per metre",
+      "Millinewton per Meter",
+      "MilliN-PER-M"
+    ],
+    "symbol": "mN/m",
+    "conversion": {
+      "multiplier": 0.001,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/MilliN-PER-M"
+  },
+  {
     "externalId": "surface_tension:n-m-per-m2",
     "name": "N-M-PER-M2",
     "quantity": "Surface Tension",
@@ -9328,7 +9376,8 @@
       "millisecond",
       "milliseconds",
       "ms",
-      "MilliSEC"
+      "MilliSEC",
+      "msec"
     ],
     "symbol": "ms",
     "conversion": {
@@ -9347,7 +9396,9 @@
       "minute",
       "min",
       "Minute",
-      "MIN"
+      "MIN",
+      "minutes",
+      "mins"
     ],
     "symbol": "min",
     "conversion": {
@@ -10263,7 +10314,8 @@
       "cubic centimetre",
       "cm³",
       "CentiM3",
-      "cubic centimeter"
+      "cubic centimeter",
+      "cc"
     ],
     "symbol": "cm³",
     "conversion": {
@@ -10429,7 +10481,8 @@
       "l",
       "l: litre",
       "Litres",
-      "litres"
+      "litres",
+      "liters"
     ],
     "symbol": "L",
     "conversion": {
@@ -11409,7 +11462,8 @@
       "L/HR",
       "L/Hr",
       "L/H",
-      "L/h"
+      "L/h",
+      "liters/h"
     ],
     "symbol": "L/hr",
     "conversion": {
@@ -11785,6 +11839,28 @@
     },
     "source": "qudt.org",
     "sourceReference": "https://qudt.org/vocab/unit/M3-PER-SEC"
+  },
+  {
+    "externalId": "volume_flow_rate:millil-per-min",
+    "name": "MilliL-PER-MIN",
+    "quantity": "Volume Flow Rate",
+    "longName": "Milliliter per Minute",
+    "aliasNames": [
+      "MilliL PER MIN",
+      "Milliliter per Minute",
+      "Millilitre per Minute",
+      "milliliter per minute",
+      "millilitre per minute",
+      "ml/min",
+      "cc/min"
+    ],
+    "symbol": "mL/min",
+    "conversion": {
+      "multiplier": 1.6666666666666667e-08,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/MilliL-PER-MIN"
   },
   {
     "externalId": "volume_flow_rate:millil-per-sec",
@@ -13421,6 +13497,28 @@
     },
     "source": "qudt.org",
     "sourceReference": "https://qudt.org/vocab/unit/MilliGM-PER-L"
+  },
+  {
+    "externalId": "mass_concentration:microgm-per-l",
+    "name": "MicroGM-PER-L",
+    "quantity": "Mass Concentration",
+    "longName": "Microgram per Liter",
+    "aliasNames": [
+      "micrograms per liter",
+      "μg/Liter",
+      "μg per L",
+      "μg/Litre",
+      "μg/l",
+      "ug/L",
+      "ug/l"
+    ],
+    "symbol": "μg/L",
+    "conversion": {
+      "multiplier": 1e-06,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/MicroGM-PER-L"
   },
   {
     "externalId": "volume_fraction:bbl_us-per-bbl_us",

@@ -6490,6 +6490,25 @@
     "sourceReference": "https://qudt.org/vocab/unit/MegaBTU_IT-PER-HR"
   },
   {
+    "externalId": "power:megaj-per-hr",
+    "name": "MegaJ-PER-HR",
+    "quantity": "Power",
+    "longName": "Megajoule per Hour",
+    "aliasNames": [
+      "MJ/hr",
+      "megajoule per hour",
+      "Megajoule per Hour",
+      "MegaJ-PER-HR"
+    ],
+    "symbol": "MJ/h",
+    "conversion": {
+      "multiplier": 277.77777777777778,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/MegaJ-PER-HR"
+  },
+  {
     "externalId": "power:megaj-per-sec",
     "name": "MegaJ-PER-SEC",
     "quantity": "Power",

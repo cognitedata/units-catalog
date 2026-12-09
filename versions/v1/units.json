@@ -1315,7 +1315,10 @@
       "Gram / CM3",
       "Gram / cm³",
       "g/cm^3",
-      "g/cm3"
+      "g/cm3",
+      "g/ml",
+      "g/mL",
+      "g/cc"
     ],
     "symbol": "g/cm³",
     "conversion": {

@@ -11811,6 +11811,28 @@
     "sourceReference": "https://qudt.org/vocab/unit/M3-PER-SEC"
   },
   {
+    "externalId": "volume_flow_rate:millil-per-min",
+    "name": "MilliL-PER-MIN",
+    "quantity": "Volume Flow Rate",
+    "longName": "Milliliter per Minute",
+    "aliasNames": [
+      "MilliL PER MIN",
+      "Milliliter per Minute",
+      "Millilitre per Minute",
+      "milliliter per minute",
+      "millilitre per minute",
+      "ml/min",
+      "cc/min"
+    ],
+    "symbol": "mL/min",
+    "conversion": {
+      "multiplier": 1.6666666666666667e-08,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/MilliL-PER-MIN"
+  },
+  {
     "externalId": "volume_flow_rate:millil-per-sec",
     "name": "MilliL-PER-SEC",
     "quantity": "Volume Flow Rate",

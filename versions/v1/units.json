@@ -12616,6 +12616,48 @@
     "sourceReference": "https://qudt.org/vocab/unit/LB-PER-SEC"
   },
   {
+    "externalId": "molar_energy:btu_it-per-mol_lb",
+    "name": "BTU_IT-PER-MOL_LB",
+    "quantity": "Molar Energy",
+    "longName": "British Thermal Unit (International Definition) per Pound Mole",
+    "aliasNames": [
+      "BTU/lbmol",
+      "Btu/lbmol",
+      "BTU/lb-mol",
+      "Btu/lb-mol",
+      "BTU/lb mol",
+      "Btu{IT}/lbmol",
+      "BTU per pound mole",
+      "british thermal unit (international definition) per pound mole",
+      "BTU_IT-PER-MOL_LB"
+    ],
+    "symbol": "Btu{IT}/lb-mol",
+    "conversion": {
+      "multiplier": 2.326,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/BTU_IT-PER-MOL_LB"
+  },
+  {
+    "externalId": "molar_energy:j-per-mol",
+    "name": "J-PER-MOL",
+    "quantity": "Molar Energy",
+    "longName": "Joule per Mole",
+    "aliasNames": [
+      "J per mol",
+      "joule per mole",
+      "J-PER-MOL"
+    ],
+    "symbol": "J/mol",
+    "conversion": {
+      "multiplier": 1.0,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/J-PER-MOL"
+  },
+  {
     "externalId": "molar_mass:gm-per-mol",
     "name": "GM-PER-MOL",
     "quantity": "Molar Mass",

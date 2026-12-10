@@ -46,6 +46,8 @@ class EquivalentUnits {
             "pressure:pa",
             "pressure:megapa",
             "pressure:n-per-millim2",
+            "surface_tension:dyn-per-centim",
+            "surface_tension:millin-per-m",
             "surface_tension:j-per-m2",
             "surface_tension:kilogm-per-sec2",
             "surface_tension:n-m-per-m2",

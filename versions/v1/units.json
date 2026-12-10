@@ -1274,6 +1274,24 @@
     "sourceReference": "https://qudt.org/vocab/unit/MilliFARAD"
   },
   {
+    "externalId": "capacitance:picofarad",
+    "name": "PicoFARAD",
+    "quantity": "Capacitance",
+    "longName": "Picofarad",
+    "aliasNames": [
+      "picofarad",
+      "Picofarad",
+      "PicoFARAD"
+    ],
+    "symbol": "pF",
+    "conversion": {
+      "multiplier": 1e-12,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/PicoFARAD"
+  },
+  {
     "externalId": "coefficient_of_heat_transfer:btu_it-per-ft2-hr-deg_f",
     "name": "BTU_IT-PER-FT2-HR-DEG_F",
     "quantity": "Coefficient of Heat Transfer",
@@ -2395,6 +2413,25 @@
     },
     "source": "qudt.org",
     "sourceReference": "https://qudt.org/vocab/unit/MilliS-PER-CentiM"
+  },
+  {
+    "externalId": "electric_conductivity:millis-per-m",
+    "name": "MilliS-PER-M",
+    "quantity": "Electric Conductivity",
+    "longName": "Millisiemens Per Meter",
+    "aliasNames": [
+      "millisiemens per meter",
+      "Millisiemens per Meter",
+      "Millisiemens Per Meter",
+      "MilliS-PER-M"
+    ],
+    "symbol": "mS/m",
+    "conversion": {
+      "multiplier": 0.001,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/MilliS-PER-M"
   },
   {
     "externalId": "electric_current:a",

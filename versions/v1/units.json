@@ -1274,6 +1274,52 @@
     "sourceReference": "https://qudt.org/vocab/unit/MilliFARAD"
   },
   {
+    "externalId": "coefficient_of_heat_transfer:btu_it-per-ft2-hr-deg_f",
+    "name": "BTU_IT-PER-FT2-HR-DEG_F",
+    "quantity": "Coefficient of Heat Transfer",
+    "longName": "British Thermal Unit (International Definition) per Square Foot Hour Degree Fahrenheit",
+    "aliasNames": [
+      "BTU/hr/ft2/F",
+      "BTU/hr/ft²/°F",
+      "BTU/(hr·ft²·°F)",
+      "Btu/(h·ft²·°F)",
+      "BTU/hr-ft2-F",
+      "BTU per hour per square foot per degree Fahrenheit",
+      "BTU_IT-PER-FT2-HR-DEG_F",
+      "BTU_IT-PER-HR-FT2-DEG_F"
+    ],
+    "symbol": "Btu{IT}/(ft²·h·°F)",
+    "conversion": {
+      "multiplier": 5.678263341113488,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/BTU_IT-PER-FT2-HR-DEG_F"
+  },
+  {
+    "externalId": "coefficient_of_heat_transfer:w-per-m2-k",
+    "name": "W-PER-M2-K",
+    "quantity": "Coefficient of Heat Transfer",
+    "longName": "Watt per Square Meter Kelvin",
+    "aliasNames": [
+      "W/(m2·K)",
+      "W/m²·K",
+      "W/m2·K",
+      "W/m²/K",
+      "W/m2/K",
+      "watt per square meter kelvin",
+      "watt per square metre kelvin",
+      "W-PER-M2-K"
+    ],
+    "symbol": "W/(m²·K)",
+    "conversion": {
+      "multiplier": 1.0,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/W-PER-M2-K"
+  },
+  {
     "externalId": "density:gm-per-centim3",
     "name": "GM-PER-CentiM3",
     "quantity": "Density",
@@ -4127,52 +4173,6 @@
     },
     "source": "qudt.org",
     "sourceReference": "https://qudt.org/vocab/unit/PER-MIN"
-  },
-  {
-    "externalId": "heat_transfer_coefficient:btu_it-per-ft2-hr-deg_f",
-    "name": "BTU_IT-PER-FT2-HR-DEG_F",
-    "quantity": "Heat Transfer Coefficient",
-    "longName": "British Thermal Unit (International Definition) per Square Foot Hour Degree Fahrenheit",
-    "aliasNames": [
-      "BTU/hr/ft2/F",
-      "BTU/hr/ft²/°F",
-      "BTU/(hr·ft²·°F)",
-      "Btu/(h·ft²·°F)",
-      "BTU/hr-ft2-F",
-      "BTU per hour per square foot per degree Fahrenheit",
-      "BTU_IT-PER-FT2-HR-DEG_F",
-      "BTU_IT-PER-HR-FT2-DEG_F"
-    ],
-    "symbol": "Btu{IT}/(ft²·h·°F)",
-    "conversion": {
-      "multiplier": 5.678263341113488,
-      "offset": 0.0
-    },
-    "source": "qudt.org",
-    "sourceReference": "https://qudt.org/vocab/unit/BTU_IT-PER-FT2-HR-DEG_F"
-  },
-  {
-    "externalId": "heat_transfer_coefficient:w-per-m2-k",
-    "name": "W-PER-M2-K",
-    "quantity": "Heat Transfer Coefficient",
-    "longName": "Watt per Square Meter Kelvin",
-    "aliasNames": [
-      "W/(m2·K)",
-      "W/m²·K",
-      "W/m2·K",
-      "W/m²/K",
-      "W/m2/K",
-      "watt per square meter kelvin",
-      "watt per square metre kelvin",
-      "W-PER-M2-K"
-    ],
-    "symbol": "W/(m²·K)",
-    "conversion": {
-      "multiplier": 1.0,
-      "offset": 0.0
-    },
-    "source": "qudt.org",
-    "sourceReference": "https://qudt.org/vocab/unit/W-PER-M2-K"
   },
   {
     "externalId": "inductance:h",

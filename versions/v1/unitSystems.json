@@ -91,6 +91,10 @@
         "unitExternalId": "frequency:hz"
       },
       {
+        "name": "Heat Transfer Coefficient",
+        "unitExternalId": "heat_transfer_coefficient:w-per-m2-k"
+      },
+      {
         "name": "Inductance",
         "unitExternalId": "inductance:h"
       },
@@ -392,6 +396,10 @@
         "unitExternalId": "frequency:hz"
       },
       {
+        "name": "Heat Transfer Coefficient",
+        "unitExternalId": "heat_transfer_coefficient:w-per-m2-k"
+      },
+      {
         "name": "Inductance",
         "unitExternalId": "inductance:h"
       },
@@ -595,6 +603,10 @@
       {
         "name": "Force",
         "unitExternalId": "force:lb_f"
+      },
+      {
+        "name": "Heat Transfer Coefficient",
+        "unitExternalId": "heat_transfer_coefficient:btu_it-per-ft2-hr-deg_f"
       },
       {
         "name": "Length",

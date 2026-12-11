@@ -4968,6 +4968,24 @@
     "sourceReference": "https://qudt.org/vocab/unit/MilliGM-PER-MilliL"
   },
   {
+    "externalId": "mass_flow_rate:gm-per-hr",
+    "name": "GM-PER-HR",
+    "quantity": "Mass Flow Rate",
+    "longName": "Gram per Hour",
+    "aliasNames": [
+      "gram per hour",
+      "Gram per Hour",
+      "GM-PER-HR"
+    ],
+    "symbol": "g/h",
+    "conversion": {
+      "multiplier": 2.7777777777777776e-07,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/GM-PER-HR"
+  },
+  {
     "externalId": "mass_flow_rate:gm-per-min",
     "name": "GM-PER-MIN",
     "quantity": "Mass Flow Rate",
@@ -5323,6 +5341,25 @@
     },
     "source": "qudt.org",
     "sourceReference": "https://qudt.org/vocab/unit/LB-PER-MIN"
+  },
+  {
+    "externalId": "mass_flow_rate:milligm-per-hr",
+    "name": "MilliGM-PER-HR",
+    "quantity": "Mass Flow Rate",
+    "longName": "Milligram per Hour",
+    "aliasNames": [
+      "mg/hr",
+      "milligram per hour",
+      "Milligram per Hour",
+      "MilliGM-PER-HR"
+    ],
+    "symbol": "mg/h",
+    "conversion": {
+      "multiplier": 2.7777777777777777e-10,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/MilliGM-PER-HR"
   },
   {
     "externalId": "mass_flow_rate:milligm-per-sec",
@@ -9133,7 +9170,8 @@
       "degreesC",
       "DEG C:",
       "degree Celsius",
-      "celcius"
+      "celcius",
+      "grad C"
     ],
     "symbol": "°C",
     "conversion": {
@@ -12662,6 +12700,48 @@
     "sourceReference": "https://qudt.org/vocab/unit/LB-PER-SEC"
   },
   {
+    "externalId": "molar_energy:btu_it-per-mol_lb",
+    "name": "BTU_IT-PER-MOL_LB",
+    "quantity": "Molar Energy",
+    "longName": "British Thermal Unit (International Definition) per Pound Mole",
+    "aliasNames": [
+      "BTU/lbmol",
+      "Btu/lbmol",
+      "BTU/lb-mol",
+      "Btu/lb-mol",
+      "BTU/lb mol",
+      "Btu{IT}/lbmol",
+      "BTU per pound mole",
+      "british thermal unit (international definition) per pound mole",
+      "BTU_IT-PER-MOL_LB"
+    ],
+    "symbol": "Btu{IT}/lb-mol",
+    "conversion": {
+      "multiplier": 2.326,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/BTU_IT-PER-MOL_LB"
+  },
+  {
+    "externalId": "molar_energy:j-per-mol",
+    "name": "J-PER-MOL",
+    "quantity": "Molar Energy",
+    "longName": "Joule per Mole",
+    "aliasNames": [
+      "J per mol",
+      "joule per mole",
+      "J-PER-MOL"
+    ],
+    "symbol": "J/mol",
+    "conversion": {
+      "multiplier": 1.0,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/J-PER-MOL"
+  },
+  {
     "externalId": "molar_mass:gm-per-mol",
     "name": "GM-PER-MOL",
     "quantity": "Molar Mass",
@@ -13212,6 +13292,44 @@
     "sourceReference": "https://qudt.org/vocab/unit/RAD-PER-SEC"
   },
   {
+    "externalId": "angular_velocity:deg-per-sec",
+    "name": "DEG-PER-SEC",
+    "quantity": "Angular Velocity",
+    "longName": "Degree per Second",
+    "aliasNames": [
+      "deg/s",
+      "degree per second",
+      "Degree per Second",
+      "DEG-PER-SEC"
+    ],
+    "symbol": "°/s",
+    "conversion": {
+      "multiplier": 0.017453292519943295,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/DEG-PER-SEC"
+  },
+  {
+    "externalId": "angular_velocity:deg-per-min",
+    "name": "DEG-PER-MIN",
+    "quantity": "Angular Velocity",
+    "longName": "Degree per Minute",
+    "aliasNames": [
+      "deg/min",
+      "degree per minute",
+      "Degree per Minute",
+      "DEG-PER-MIN"
+    ],
+    "symbol": "°/min",
+    "conversion": {
+      "multiplier": 0.0002908882086657216,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/DEG-PER-MIN"
+  },
+  {
     "externalId": "torque:kilon-m",
     "name": "KiloN-M",
     "quantity": "Torque",
@@ -13219,7 +13337,8 @@
     "aliasNames": [
       "KN.M",
       "KN.m",
-      "kilo newton meter"
+      "kilo newton meter",
+      "kNm"
     ],
     "symbol": "kN·m",
     "conversion": {

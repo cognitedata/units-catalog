@@ -2418,7 +2418,7 @@
     "externalId": "electric_conductivity:millis-per-m",
     "name": "MilliS-PER-M",
     "quantity": "Electric Conductivity",
-    "longName": "Millisiemens Per Meter",
+    "longName": "Millisiemens per Meter",
     "aliasNames": [
       "millisiemens per meter",
       "Millisiemens per Meter",

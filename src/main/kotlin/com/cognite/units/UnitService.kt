@@ -61,6 +61,8 @@ class UnitService(units: String, systems: String) {
         return name
             .replace("\u22c5", " ") // dot operator -> space (multiplication)
             .replace("\u00b7", " ") // middle dot -> space (multiplication)
+            .replace("\u2022", " ") // bullet -> space (multiplication)
+            .replace("\u2219", " ") // bullet operator -> space (multiplication)
             .replace("*", " ") // asterisk -> space (multiplication)
             .replace("\u00b5", "\u03bc") // micro sign -> greek mu
             .replace("\u2126", "\u03a9") // ohm sign -> greek omega

@@ -9124,7 +9124,8 @@
       "degreesC",
       "DEG C:",
       "degree Celsius",
-      "celcius"
+      "celcius",
+      "grad C"
     ],
     "symbol": "°C",
     "conversion": {
@@ -13248,7 +13249,8 @@
     "aliasNames": [
       "KN.M",
       "KN.m",
-      "kilo newton meter"
+      "kilo newton meter",
+      "kNm"
     ],
     "symbol": "kN·m",
     "conversion": {

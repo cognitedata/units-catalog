@@ -39,6 +39,10 @@
         "unitExternalId": "capacitance:farad"
       },
       {
+        "name": "Coefficient of Heat Transfer",
+        "unitExternalId": "coefficient_of_heat_transfer:w-per-m2-k"
+      },
+      {
         "name": "Density",
         "unitExternalId": "density:kilogm-per-m3"
       },
@@ -348,6 +352,10 @@
         "unitExternalId": "capacitance:farad"
       },
       {
+        "name": "Coefficient of Heat Transfer",
+        "unitExternalId": "coefficient_of_heat_transfer:w-per-m2-k"
+      },
+      {
         "name": "Density",
         "unitExternalId": "density:kilogm-per-m3"
       },
@@ -579,6 +587,10 @@
       {
         "name": "Area",
         "unitExternalId": "area:ft2"
+      },
+      {
+        "name": "Coefficient of Heat Transfer",
+        "unitExternalId": "coefficient_of_heat_transfer:btu_it-per-ft2-hr-deg_f"
       },
       {
         "name": "Density",

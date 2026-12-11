@@ -4922,6 +4922,24 @@
     "sourceReference": "https://qudt.org/vocab/unit/MilliGM-PER-MilliL"
   },
   {
+    "externalId": "mass_flow_rate:gm-per-hr",
+    "name": "GM-PER-HR",
+    "quantity": "Mass Flow Rate",
+    "longName": "Gram per Hour",
+    "aliasNames": [
+      "gram per hour",
+      "Gram per Hour",
+      "GM-PER-HR"
+    ],
+    "symbol": "g/h",
+    "conversion": {
+      "multiplier": 2.7777777777777776e-07,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/GM-PER-HR"
+  },
+  {
     "externalId": "mass_flow_rate:gm-per-min",
     "name": "GM-PER-MIN",
     "quantity": "Mass Flow Rate",
@@ -5277,6 +5295,25 @@
     },
     "source": "qudt.org",
     "sourceReference": "https://qudt.org/vocab/unit/LB-PER-MIN"
+  },
+  {
+    "externalId": "mass_flow_rate:milligm-per-hr",
+    "name": "MilliGM-PER-HR",
+    "quantity": "Mass Flow Rate",
+    "longName": "Milligram per Hour",
+    "aliasNames": [
+      "mg/hr",
+      "milligram per hour",
+      "Milligram per Hour",
+      "MilliGM-PER-HR"
+    ],
+    "symbol": "mg/h",
+    "conversion": {
+      "multiplier": 2.7777777777777777e-10,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/MilliGM-PER-HR"
   },
   {
     "externalId": "mass_flow_rate:milligm-per-sec",
@@ -13165,6 +13202,44 @@
     },
     "source": "qudt.org",
     "sourceReference": "https://qudt.org/vocab/unit/RAD-PER-SEC"
+  },
+  {
+    "externalId": "angular_velocity:deg-per-sec",
+    "name": "DEG-PER-SEC",
+    "quantity": "Angular Velocity",
+    "longName": "Degree per Second",
+    "aliasNames": [
+      "deg/s",
+      "degree per second",
+      "Degree per Second",
+      "DEG-PER-SEC"
+    ],
+    "symbol": "°/s",
+    "conversion": {
+      "multiplier": 0.017453292519943295,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/DEG-PER-SEC"
+  },
+  {
+    "externalId": "angular_velocity:deg-per-min",
+    "name": "DEG-PER-MIN",
+    "quantity": "Angular Velocity",
+    "longName": "Degree per Minute",
+    "aliasNames": [
+      "deg/min",
+      "degree per minute",
+      "Degree per Minute",
+      "DEG-PER-MIN"
+    ],
+    "symbol": "°/min",
+    "conversion": {
+      "multiplier": 0.0002908882086657216,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/DEG-PER-MIN"
   },
   {
     "externalId": "torque:kilon-m",

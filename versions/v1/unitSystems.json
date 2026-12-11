@@ -139,6 +139,10 @@
         "unitExternalId": "mass_fraction:kilogm-per-kilogm"
       },
       {
+        "name": "Molar Energy",
+        "unitExternalId": "molar_energy:j-per-mol"
+      },
+      {
         "name": "Molar Flux",
         "unitExternalId": "molar_flux:mol-per-m2-sec"
       },
@@ -432,6 +436,10 @@
         "unitExternalId": "mass_fraction:kilogm-per-kilogm"
       },
       {
+        "name": "Molar Energy",
+        "unitExternalId": "molar_energy:j-per-mol"
+      },
+      {
         "name": "Molar Mass",
         "unitExternalId": "molar_mass:kilogm-per-mol"
       },
@@ -607,6 +615,10 @@
       {
         "name": "Mass Flow Rate",
         "unitExternalId": "mass_flow_rate:lb-per-sec"
+      },
+      {
+        "name": "Molar Energy",
+        "unitExternalId": "molar_energy:btu_it-per-mol_lb"
       },
       {
         "name": "Molar Mass",

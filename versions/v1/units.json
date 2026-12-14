@@ -1328,7 +1328,9 @@
       "watt per square meter kelvin",
       "watt per square metre kelvin",
       "W-PER-M2-K",
-      "W/M2*DEGC"
+      "W/M2*DEGC",
+      "W/(m²·°C)",
+      "W/(m2·°C)"
     ],
     "symbol": "W/(m²·K)",
     "conversion": {
@@ -6607,7 +6609,9 @@
       "mega british thermal unit (international definition) per hour",
       "MegaBTU_IT per HR",
       "MegaBTU_IT PER HR",
-      "MMbtuH"
+      "MMbtuH",
+      "MMBtu/h",
+      "MMBTU/h"
     ],
     "symbol": "MBtu{IT}/h",
     "conversion": {

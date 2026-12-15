@@ -862,6 +862,28 @@
     "sourceReference": null
   },
   {
+    "externalId": "angular_acceleration:rev-per-min-sec",
+    "name": "REV-PER-MIN-SEC",
+    "quantity": "Angular Acceleration",
+    "longName": "Revolution per Minute Second",
+    "aliasNames": [
+      "rpm/s",
+      "RPM/s",
+      "Rpm/s",
+      "rev/min/s",
+      "revolution per minute per second",
+      "Revolution per Minute Second",
+      "REV-PER-MIN-SEC"
+    ],
+    "symbol": "rev/(min·s)",
+    "conversion": {
+      "multiplier": 0.10471975511965977,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/REV-PER-MIN-SEC"
+  },
+  {
     "externalId": "angular_acceleration:rev-per-sec2",
     "name": "REV-PER-SEC2",
     "quantity": "Angular Acceleration",
@@ -12951,6 +12973,26 @@
     "sourceReference": "https://qudt.org/vocab/unit/W-PER-M2"
   },
   {
+    "externalId": "power_per_area:milliw-per-centim2",
+    "name": "MilliW-PER-CentiM2",
+    "quantity": "Power Per Area",
+    "longName": "Milliwatt per Square Centimeter",
+    "aliasNames": [
+      "mW/cm2",
+      "milliwatt per square centimeter",
+      "Milliwatt per Square Centimeter",
+      "Milliwatt per Square Centimetre",
+      "MilliW-PER-CentiM2"
+    ],
+    "symbol": "mW/cm²",
+    "conversion": {
+      "multiplier": 10.0,
+      "offset": 0.0
+    },
+    "source": "Custom based on qudt.org - https://qudt.org/vocab/unit/W-PER-CentiM2",
+    "sourceReference": null
+  },
+  {
     "externalId": "energy_per_area:j-per-m2",
     "name": "J-PER-M2",
     "quantity": "Energy Per Area",
@@ -12967,6 +13009,26 @@
     },
     "source": "qudt.org",
     "sourceReference": "https://qudt.org/vocab/unit/J-PER-M2"
+  },
+  {
+    "externalId": "energy_per_area:millij-per-centim2",
+    "name": "MilliJ-PER-CentiM2",
+    "quantity": "Energy Per Area",
+    "longName": "Millijoule per Square Centimeter",
+    "aliasNames": [
+      "mJ/cm2",
+      "millijoule per square centimeter",
+      "Millijoule per Square Centimeter",
+      "Millijoule per Square Centimetre",
+      "MilliJ-PER-CentiM2"
+    ],
+    "symbol": "mJ/cm²",
+    "conversion": {
+      "multiplier": 10.0,
+      "offset": 0.0
+    },
+    "source": "Custom based on qudt.org - https://qudt.org/vocab/unit/J-PER-CentiM2",
+    "sourceReference": null
   },
   {
     "externalId": "energy_per_area:megaj-per-m2",

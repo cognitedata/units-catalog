@@ -1292,6 +1292,27 @@
     "sourceReference": "https://qudt.org/vocab/unit/PicoFARAD"
   },
   {
+    "externalId": "currency:ccy_usd",
+    "name": "CCY_USD",
+    "quantity": "Currency",
+    "longName": "US Dollar",
+    "aliasNames": [
+      "USD",
+      "US dollar",
+      "US Dollar",
+      "United States dollar",
+      "United States Dollar",
+      "US$"
+    ],
+    "symbol": "$",
+    "conversion": {
+      "multiplier": 1.0,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/CCY_USD"
+  },
+  {
     "externalId": "coefficient_of_heat_transfer:btu_it-per-ft2-hr-deg_f",
     "name": "BTU_IT-PER-FT2-HR-DEG_F",
     "quantity": "Coefficient of Heat Transfer",
@@ -2739,6 +2760,46 @@
     },
     "source": "qudt.org",
     "sourceReference": "https://qudt.org/vocab/unit/V"
+  },
+  {
+    "externalId": "electric_charge:c",
+    "name": "C",
+    "quantity": "Electric Charge",
+    "longName": "Coulomb",
+    "aliasNames": [
+      "coulomb",
+      "Coulomb",
+      "C"
+    ],
+    "symbol": "C",
+    "conversion": {
+      "multiplier": 1.0,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/C"
+  },
+  {
+    "externalId": "electric_charge:a-hr",
+    "name": "A-HR",
+    "quantity": "Electric Charge",
+    "longName": "Ampere Hour",
+    "aliasNames": [
+      "A.h",
+      "A·h",
+      "Ah",
+      "ampere hour",
+      "Ampere Hour",
+      "Ampere hour",
+      "ampere-hour"
+    ],
+    "symbol": "A·h",
+    "conversion": {
+      "multiplier": 3600.0,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/A-HR"
   },
   {
     "externalId": "energy:btu_it",
@@ -13035,6 +13096,26 @@
     },
     "source": "qudt.org",
     "sourceReference": "https://qudt.org/vocab/unit/CentiST"
+  },
+  {
+    "externalId": "kinematic_viscosity:m2-per-sec",
+    "name": "M2-PER-SEC",
+    "quantity": "Kinematic Viscosity",
+    "longName": "Square Meter Per Second",
+    "aliasNames": [
+      "m2/s",
+      "m²/s",
+      "square meter per second",
+      "Square Metre per Second",
+      "Square Meter per Second"
+    ],
+    "symbol": "m²/s",
+    "conversion": {
+      "multiplier": 1.0,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/M2-PER-SEC"
   },
   {
     "externalId": "angle_per_length:rad-per-m",

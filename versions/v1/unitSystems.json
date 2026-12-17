@@ -43,6 +43,10 @@
         "unitExternalId": "coefficient_of_heat_transfer:w-per-m2-k"
       },
       {
+        "name": "Currency",
+        "unitExternalId": "currency:ccy_usd"
+      },
+      {
         "name": "Density",
         "unitExternalId": "density:kilogm-per-m3"
       },
@@ -61,6 +65,10 @@
       {
         "name": "Electric Conductivity",
         "unitExternalId": "electric_conductivity:s-per-m"
+      },
+      {
+        "name": "Electric Charge",
+        "unitExternalId": "electric_charge:c"
       },
       {
         "name": "Electric Current",

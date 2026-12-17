@@ -910,6 +910,26 @@
     "sourceReference": "https://qudt.org/vocab/unit/REV-PER-SEC2"
   },
   {
+    "externalId": "angular_acceleration:deg-per-sec2",
+    "name": "DEG-PER-SEC2",
+    "quantity": "Angular Acceleration",
+    "longName": "Degree per Square Second",
+    "aliasNames": [
+      "deg/s²",
+      "deg/s^2",
+      "degree per square second",
+      "Degree per Square Second",
+      "DEG-PER-SEC2"
+    ],
+    "symbol": "°/s²",
+    "conversion": {
+      "multiplier": 0.017453292519943295,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/DEG-PER-SEC2"
+  },
+  {
     "externalId": "angular_velocity:rev-per-hr",
     "name": "REV-PER-HR",
     "quantity": "Angular Velocity",
@@ -13327,6 +13347,24 @@
     },
     "source": "qudt.org",
     "sourceReference": "https://qudt.org/vocab/unit/RAD-PER-SEC"
+  },
+  {
+    "externalId": "angular_velocity:rad-per-min",
+    "name": "RAD-PER-MIN",
+    "quantity": "Angular Velocity",
+    "longName": "Radian per Minute",
+    "aliasNames": [
+      "radian per minute",
+      "Radian per Minute",
+      "RAD-PER-MIN"
+    ],
+    "symbol": "rad/min",
+    "conversion": {
+      "multiplier": 0.016666666666666667,
+      "offset": 0.0
+    },
+    "source": "qudt.org",
+    "sourceReference": "https://qudt.org/vocab/unit/RAD-PER-MIN"
   },
   {
     "externalId": "angular_velocity:deg-per-sec",
